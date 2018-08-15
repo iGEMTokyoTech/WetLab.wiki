@@ -1,0 +1,1 @@
+[Mammalian Cell (Yodosha)](https://www.yodosha.co.jp/bookdata/9784758101752/9784758101752_02.pdf)
